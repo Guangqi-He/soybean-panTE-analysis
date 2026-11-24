@@ -2,7 +2,7 @@
 
 This repository contains relevant data, custom scripts, and workflow notes for the manuscript:
 
-**A pan-genome transposable element library reveals TE-derived variants and epigenetic rewiring of gene expression during soybean domestication**
+**A pan-genome transposable element library reveals their evolutionary dynamics and associated regulatory and epigenomic variations in soybean**
 
 Transposable elements (TEs) are key drivers of genome evolution, but their contribution to soybean domestication has remained incompletely understood. In this study, we constructed a comprehensive *Glycine* pan-genome TE library from 53 high-quality genomes and identified 18,797 non-redundant TE families. We further investigated TE presence/absence polymorphisms, TE-derived variants, TE-associated epigenetic changes, and their effects on gene expression during soybean domestication.
 
